@@ -1,0 +1,10 @@
+{
+  "id": "daoxe-openai-compatible",
+  "name": "DaoXE (OpenAI-compatible)",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Ask any OpenAI-compatible gateway (default https://daoxe.com/v1) from your notes. Bring your own key; nothing hardcoded.",
+  "author": "seven7763",
+  "authorUrl": "https://daoxe.com/?utm_source=obsidian&utm_medium=plugin&utm_campaign=daoxe-obsidian&utm_content=manifest",
+  "isDesktopOnly": false
+}
